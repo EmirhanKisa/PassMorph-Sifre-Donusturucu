@@ -14,4 +14,4 @@ Bu proje, "Mobil Programlama" dersi kapsamında geliştirilmiş bir Android uygu
 4. Emülatör veya USB ile bağlı cihazınızda uygulama açılacaktır.
 
 ## 📷 Ekran Görüntüleri
-Image.png
+![Uygulama Resmi](Image.png)
