@@ -14,4 +14,4 @@ Bu proje, "Mobil Programlama" dersi kapsamında geliştirilmiş bir Android uygu
 4. Emülatör veya USB ile bağlı cihazınızda uygulama açılacaktır.
 
 ## 📷 Ekran Görüntüleri
-*(Hocam buraya ekran görüntüsü eklemek istersen: GitHub'da bu düzenleme ekranındayken bilgisayarındaki resim dosyasını buraya sürükleyip bırak, otomatik kod oluşturur)*
+Image.png
